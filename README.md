@@ -166,6 +166,19 @@ const API_BASE_URL = "http://127.0.0.1:8000";
 
 Open http://localhost:5500/login.html in your browser.
 
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Registration Page
+![Registration Page](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+
+
 ## Deployment
 
 The frontend is deployed using Render Static Site, while the backend is deployed using Render Web Service. Neon provides the cloud PostgreSQL database.
