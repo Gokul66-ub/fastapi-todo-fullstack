@@ -14,15 +14,18 @@ from dependencies import get_current_user
 
 app=FastAPI()
 
+origins = [
+    "http://localhost:5500",
+    "http://127.0.0.1:5500",
+    "https://fastapi-todo-frontend.onrender.com"
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://127.0.0.1:5500",
-        "http://localhost:5500",
-    ],  # Or ["*"] for local development only
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
-    allow_headers=["*"],
+    allow_headers=["*"]
 )
 
 # Create Table in the Database
