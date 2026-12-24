@@ -17,6 +17,7 @@ app=FastAPI()
 origins = [
     "http://localhost:5500",
     "http://127.0.0.1:5500",
+    "https://fastapi-todo-frontend-40m8.onrender.com"
     "https://fastapi-todo-frontend.onrender.com"
 ]
 
