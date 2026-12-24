@@ -2,7 +2,7 @@ const alertMessage=document.getElementById('alertMessage');
 const registerForm=document.getElementById('registerForm');
 const registerBtn=document.getElementById('registerBtn');
 
-const API_URL = "http://127.0.0.1:8000";
+
 
 
 function showAlertMessage(message,type){
@@ -42,7 +42,7 @@ registerForm.addEventListener('submit',async(event)=>{
         registerBtn.disabled=true;
         registerBtn.textContent='Registering...';
 
-        const response=await fetch(`${API_URL}/register`,{
+        const response=await fetch(`${API_BASE_URL}/register`,{
             method:'POST',
             headers:{
                 'Content-Type':'application/json'

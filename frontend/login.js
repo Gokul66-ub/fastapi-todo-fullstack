@@ -2,7 +2,7 @@ const loginForm=document.getElementById('loginForm');
 const loginBtn=document.getElementById('loginBtn');
 const alertMessage=document.getElementById('alertMessage');
 
-const API_URL = "http://127.0.0.1:8000";
+
 
 async function checkExistingLogin(){
 
@@ -13,7 +13,7 @@ async function checkExistingLogin(){
     }
 
     try{
-        const response=await fetch(`${API_URL}/me`,{
+        const response=await fetch(`${API_BASE_URL}/me`,{
             method:'GET',
             headers:{'Authorization':`Bearer ${token}`}
         });
@@ -67,7 +67,7 @@ loginForm.addEventListener('submit',async(event)=>{
         loginBtn.disabled=true;
         loginBtn.textContent='Logging in..';
 
-        const response=await fetch(`${API_URL}/login`,{
+        const response=await fetch(`${API_BASE_URL}/login`,{
             method:'POST',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify(user)
