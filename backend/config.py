@@ -17,3 +17,8 @@ ACCESS_TOKEN_EXPIRE_MINUTES = int(
 
 if not SECRET_KEY:
     raise RuntimeError("SECRET_KEY is not configured")
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+
+if not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL is not configured")
